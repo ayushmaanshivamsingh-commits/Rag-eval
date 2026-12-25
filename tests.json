@@ -1,18 +1,27 @@
 [
-  {
-    "question": "What is a gliding drone?",
-    "expected": "unmanned aerial vehicle"
-  },
-  {
-    "question": "What forces act on a gliding drone?",
-    "expected": "drag"
-  },
-  {
-    "question": "What are the types of gliding drones?",
-    "expected": "pure glider"
-  },
-  {
-    "question": "When does a powered glider use its motor?",
-    "expected": "take-off"
-  }
+  {"question": "What is a gliding drone?", "expected": "unmanned aerial vehicle"},
+  {"question": "What forces act on a gliding drone?", "expected": "drag"},
+  {"question": "What are the types of gliding drones?", "expected": "pure glider"},
+  {"question": "When does a powered glider use its motor?", "expected": "take-off"},
+
+  {"question": "What happens to a glider's height as it travels ahead?", "expected": "gradually losing altitude"},
+  {"question": "Which kind of energy is turned into forward movement?", "expected": "gravitational potential energy"},
+  {"question": "What creates the upward force in place of a continuously running motor?", "expected": "aerodynamic lift"},
+  {"question": "Is a glide the same as dropping straight down?", "expected": "rather than simply falling vertically"},
+  {"question": "What must move across the wing before lift is produced?", "expected": "airflow over wing"},
+  {"question": "Which glider type gets no engine power while gliding?", "expected": "no propulsion"},
+  {"question": "What does a powered glider switch to after climbing?", "expected": "power-off gliding phase"},
+  {"question": "Why might the real landing range be shorter than calculated?", "expected": "safety margin"},
+
+  {"question": "How fast a drone is coming down is known as what, and how is it defined?", "expected": "vertical rate at which the aircraft loses altitude"},
+  {"question": "What leads to a stall?", "expected": "critical angle-of-attack"},
+  {"question": "How is wing loading calculated?", "expected": "weight divided by wing area"},
+  {"question": "How do you work out the aspect ratio of a wing?", "expected": "wing span squared"},
+  {"question": "What kind of air does atmospheric heating create?", "expected": "buoyant rising air"},
+  {"question": "How can a hill help a glider stay up?", "expected": "forced upward by a hill"},
+  {"question": "What manoeuvre slows the descent just before landing?", "expected": "near touchdown"},
+  {"question": "Which speed should be used to stay in the air the longest?", "expected": "minimum sink speed"},
+  {"question": "How does flying into the wind affect range?", "expected": "headwind generally reduces"},
+  {"question": "Where can gliding help if the motor fails?", "expected": "emergency"},
+  {"question": "For which phases do powered gliders mainly use their engines?", "expected": "launch/climb"}
 ]

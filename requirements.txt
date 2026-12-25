@@ -1,2 +1,4 @@
 pypdf
 sentence-transformers
+google-genai
+python-dotenv
