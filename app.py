@@ -1,3 +1,5 @@
+import json
+
 from pypdf import PdfReader
 
 chunks = []
@@ -21,16 +23,14 @@ def search(question, k=3):
     top = scores.argsort()[::-1][:k]
     return [(float(scores[i]), chunks[i]) for i in top]
 
-tests = [
-    ("What is a gliding drone?", "unmanned aerial vehicle"),
-    ("What forces act on a gliding drone?", "drag"),
-    ("What are the types of gliding drones?", "pure glider"),
-    ("When does a powered glider use its motor?", "take-off"),
-]
+with open("tests.json", encoding="utf-8") as tests_file:
+    tests = json.load(tests_file)
 
 for k in [1, 3, 5]:
     hits = 0
-    for question, expected in tests:
+    for test in tests:
+        question = test["question"]
+        expected = test["expected"]
         texts = [c["text"].lower().replace("\n", " ") for _, c in search(question, k)]
         found = any(expected in t for t in texts)
         hits += found

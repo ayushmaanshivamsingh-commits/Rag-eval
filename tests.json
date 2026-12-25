@@ -1,0 +1,18 @@
+[
+  {
+    "question": "What is a gliding drone?",
+    "expected": "unmanned aerial vehicle"
+  },
+  {
+    "question": "What forces act on a gliding drone?",
+    "expected": "drag"
+  },
+  {
+    "question": "What are the types of gliding drones?",
+    "expected": "pure glider"
+  },
+  {
+    "question": "When does a powered glider use its motor?",
+    "expected": "take-off"
+  }
+]
